@@ -1,11 +1,21 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="assets/legion.jpg"><title>LEGION — лазертаг в Костроме</title>
-<meta name="description" content="LEGION в Костроме. Космический лазертаг, дни рождения, корпоративы и комнаты отдыха.">
-<style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LEGION — лазертаг в Костроме</title>
+  <meta name="description" content="Космический лазертаг, детские дни рождения и корпоративы. После игры можно устроить чаепитие в комнате отдыха.">
+  <meta name="theme-color" content="#0b0d0b">
+
+  <!-- Шрифты: Unbounded (заголовки) + Manrope (текст), обе с кириллицей -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;700;900&display=swap" rel="stylesheet">
+
+  <!-- Флаг "JS включён": без JS анимации появления не скрывают контент -->
+  <script>document.documentElement.classList.add('js');</script>
+
+  <style>
     /* =========================================================
        1. ПЕРЕМЕННЫЕ И БАЗОВЫЕ СТИЛИ
        ========================================================= */
@@ -701,54 +711,431 @@
       .footer__inner { flex-direction: column; text-align: center; }
     }
   </style>
-<style>
-.club-nav {display:flex;align-items:center;gap:24px;}
-.club-nav a,.club-mobile summary {color:var(--text);font-weight:700;}
-.club-nav a:hover,.club-nav a:focus-visible {color:var(--accent);}
-.club-mobile {display:none;}
-.club-options {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px;}
-.club-options article {padding:20px;border:1px solid #ffffff28;border-radius:8px;}
-.club-options h3 {margin:0 0 8px;}
-.club-photos {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px;}
-.club-photos img {display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;}
-@media(max-width:720px) {
-  .club-desktop {display:none;}
-  .club-mobile {display:block;margin-left:auto;}
-  .club-mobile summary {cursor:pointer;padding:9px 10px;}
-  .club-mobile .club-nav {position:absolute;inset:100% 0 auto;align-items:stretch;flex-direction:column;gap:0;background:#111510;border-bottom:1px solid #ffffff30;}
-  .club-mobile .club-nav a {padding:12px 20px;}
-  .header .header__inner {gap:6px;}
-  .header .logo {font-size:clamp(12px,4vw,16px);}
-  .header .btn {padding-inline:10px;font-size:12px;}
-  .club-options,.club-photos {grid-template-columns:1fr;}
-}
-</style></head>
-<body id="top">
-<header class="header"><div class="container header__inner"><a class="logo" href="#top">LEGION</a><nav class="club-nav club-desktop" aria-label="Главное меню"><a href="#about">Форматы игр</a><a href="#gallery">Фото</a><a href="#contacts">Контакты</a></nav><details class="club-mobile"><summary>Меню</summary><nav class="club-nav" aria-label="Главное меню"><a href="#about">Форматы игр</a><a href="#gallery">Фото</a><a href="#contacts">Контакты</a></nav></details><a class="btn btn--primary btn--sm" href="https://vk.me/44lasertag">Записаться</a></div></header>
-<main>
-<section class="hero"><div class="container">
-<div class="hero__content">
-<div class="hero__badge"><i></i>Лазертаг-клуб LEGION</div>
-<h1 class="hero__title"><span class="neon">Лазертаг</span><span class="hero__location">в Костроме</span></h1>
-<p class="hero__text">Космический лазертаг, детские дни рождения и корпоративы. После игры можно собраться в комнате отдыха и устроить чаепитие.</p>
-<div class="hero__actions"><a class="btn btn--primary" href="https://vk.me/44lasertag">Написать ВКонтакте</a><a class="btn btn--ghost" href="#contacts">Как добраться</a></div>
-</div>
-<div class="hero__stats"><div class="stat"><div class="stat__value">09:00–00:00</div><div class="stat__label">Ежедневно</div></div><div class="stat"><div class="stat__value">До 21:00</div><div class="stat__label">Бронирование</div></div></div>
-</div></section>
-<section class="section section--alt" id="about"><div class="container"><h2 class="section-title">Игры <span class="accent">и праздники</span></h2><p class="section-text">На арене можно сыграть с друзьями, отметить детский день рождения или провести корпоратив. В комнату отдыха можно принести угощения. Узнайте стоимость и свободное время у клуба.</p><div class="club-options"><article><h3>Космический лазертаг</h3><p>Командная игра на арене клуба.</p></article><article><h3>День рождения</h3><p>Игра и чаепитие в комнате отдыха. Угощения можно принести с собой.</p></article><article><h3>Корпоратив</h3><p>Игра для взрослых. Формат и время можно согласовать с клубом.</p></article></div><div class="contacts__actions"><a class="btn btn--ghost" href="https://vk.me/44lasertag">Уточнить стоимость</a></div></div></section>
-<section class="section" id="gallery"><div class="container"><h2 class="section-title">Фото <span class="accent">клуба</span></h2><div class="club-photos"><a href="assets/party-room.jpg"><img src="assets/party-room.jpg" alt="Праздничный стол в комнате отдыха LEGION" loading="lazy"></a><a href="assets/lounge.jpg"><img src="assets/lounge.jpg" alt="Гости в комнате отдыха LEGION" loading="lazy"></a></div></div></section><section class="section" id="contacts"><div class="container"><h2 class="section-title">Адрес <span class="accent">и запись</span></h2><p class="section-text">Кострома, улица Ткачей, 7, ТЦ «Галерея»</p><div class="contacts__actions"><a class="btn btn--primary" href="tel:+79159712121">+7 (915) 971-21-21</a><a class="btn btn--ghost" href="https://yandex.ru/maps/?text=%D0%9A%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BC%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A2%D0%BA%D0%B0%D1%87%D0%B5%D0%B9%2C%207%2C%20%D0%A2%D0%A6%20%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%B5%D1%8F">Открыть на карте</a></div></div></section>
-</main>
-<footer class="footer"><div class="container"><div class="footer__inner"><p class="footer__copy">Лазертаг-клуб LEGION, Кострома</p><a class="btn btn--ghost btn--sm" href="https://vk.ru/44lasertag">Группа ВКонтакте</a></div></div></footer>
-<script>
-const menu = document.querySelector('.club-mobile');
-menu.addEventListener('click', (event) => {
-  if (event.target.closest('a')) menu.open = false;
-});
-menu.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape' && menu.open) {
-    menu.open = false;
-    menu.querySelector('summary').focus();
-  }
-});
-</script></body>
+</head>
+
+<body>
+
+  <!-- =========================================================
+       1. ШАПКА
+       ========================================================= -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="LEGION — на главную">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2" fill="currentColor"/>
+          <path d="M12 1v5M12 18v5M1 12h5M18 12h5"/>
+        </svg>
+        LEGION
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#about">О клубе</a></li>
+          <li><a class="nav__link" href="#services">Форматы игр</a></li>
+          <li><a class="nav__link" href="#gallery">Галерея</a></li>
+          <li><a class="nav__link" href="#reviews">Отзывы</a></li>
+          <li><a class="nav__link" href="#contacts">Контакты</a></li>
+        </ul>
+        <!-- Кнопка записи внутри мобильного меню -->
+        <a class="btn btn--primary nav__cta" href="https://vk.me/44lasertag" target="_blank" rel="noopener noreferrer">Записаться</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--primary btn--sm header__cta" href="https://vk.me/44lasertag" target="_blank" rel="noopener noreferrer">Записаться</a>
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- =========================================================
+         2. HERO
+         ========================================================= -->
+    <section class="hero">
+      <!-- Декоративный вращающийся прицел -->
+      <div class="hero__scope" aria-hidden="true">
+        <svg viewBox="0 0 200 200" fill="none" stroke="currentColor">
+          <circle cx="100" cy="100" r="96" stroke-width=".6" stroke-dasharray="2 6"/>
+          <circle cx="100" cy="100" r="72" stroke-width=".8"/>
+          <circle cx="100" cy="100" r="42" stroke-width=".6" stroke-dasharray="10 4"/>
+          <circle cx="100" cy="100" r="3" fill="currentColor"/>
+          <path d="M100 0v62M100 138v62M0 100h62M138 100h62" stroke-width=".8"/>
+        </svg>
+      </div>
+
+      <div class="container">
+        <div class="hero__content">
+          <div class="hero__badge reveal"><i></i>Клуб LEGION</div>
+
+          <h1 class="hero__title reveal" style="--d:.1s">
+            <span class="neon">Лазертаг</span>
+            <span class="hero__location">в Костроме</span>
+          </h1>
+
+          <p class="hero__text reveal" style="--d:.2s">Космический лазертаг, детские дни рождения и корпоративы. После игры можно устроить чаепитие в комнате отдыха.</p>
+
+          <div class="hero__actions reveal" style="--d:.3s">
+            <a class="btn btn--primary" href="https://vk.me/44lasertag" target="_blank" rel="noopener noreferrer">
+              Записаться на игру
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="#services">Форматы игр</a>
+          </div>
+        </div>
+
+        <div class="hero__stats reveal" style="--d:.4s">
+          <div class="stat"><div class="stat__value">09:00–00:00</div><div class="stat__label">Работаем ежедневно</div></div>
+          <div class="stat"><div class="stat__value">До 21:00</div><div class="stat__label">Приём бронирований</div></div>
+          <div class="stat"><div class="stat__value">ТЦ «Галерея»</div><div class="stat__label">Улица Ткачей, 7</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. О КЛУБЕ
+         ========================================================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-label">01 / О клубе</div>
+          <h2 class="section-title">Игры и праздники<br><span class="accent">на арене</span></h2>
+          <p class="section-text">Клуб LEGION проводит игры и праздники в ТЦ «Галерея». В комнаты отдыха можно принести свои угощения.</p>
+        </div>
+
+        <div class="about__grid">
+          <article class="card reveal" style="--d:0s">
+            <span class="card__num">01</span>
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5l-8-3z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3 class="card__title">Космический лазертаг</h3>
+            <p class="card__text">Командная игра на арене клуба.</p>
+          </article>
+
+          <article class="card reveal" style="--d:.1s">
+            <span class="card__num">02</span>
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>
+            </div>
+            <h3 class="card__title">День рождения</h3>
+            <p class="card__text">Лазертаг и чаепитие в комнате отдыха.</p>
+          </article>
+
+          <article class="card reveal" style="--d:.2s">
+            <span class="card__num">03</span>
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2.2.6 3.5 2.6 3.5 6"/></svg>
+            </div>
+            <h3 class="card__title">Корпоратив</h3>
+            <p class="card__text">Командная игра для взрослых. Время и программу можно согласовать с клубом.</p>
+          </article>
+
+          <article class="card reveal" style="--d:.3s">
+            <span class="card__num">04</span>
+            <div class="card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="12" width="7" height="8"/><rect x="14" y="12" width="7" height="8"/><rect x="8.5" y="4" width="7" height="8"/></svg>
+            </div>
+            <h3 class="card__title">Комнаты отдыха</h3>
+            <p class="card__text">Можно принести свои угощения.</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. УСЛУГИ И ЦЕНЫ
+         ========================================================= -->
+    <section class="section section--alt" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-label">02 / Игры и цены</div>
+          <h2 class="section-title">Выберите <span class="accent">формат игры</span></h2>
+        </div>
+
+        <div class="services__grid">
+          <article class="price-card reveal">
+            <h3 class="price-card__title">Космический лазертаг</h3>
+            <p class="card__text">Командная игра на арене клуба.</p>
+            <a class="btn btn--ghost" href="https://vk.me/44lasertag">Уточнить стоимость</a>
+          </article>
+          <article class="price-card reveal">
+            <h3 class="price-card__title">День рождения</h3>
+            <p class="card__text">Лазертаг и чаепитие в комнате отдыха.</p>
+            <a class="btn btn--ghost" href="https://vk.me/44lasertag">Уточнить стоимость</a>
+          </article>
+          <article class="price-card reveal">
+            <h3 class="price-card__title">Корпоратив</h3>
+            <p class="card__text">Командная игра для взрослых. Время и программу можно согласовать с клубом.</p>
+            <a class="btn btn--ghost" href="https://vk.me/44lasertag">Уточнить стоимость</a>
+          </article>
+        </div>
+
+        <div class="services__cta reveal">
+          <p>Стоимость для вашей группы и свободные даты уточняйте при записи.</p>
+          <div class="services__cta-actions">
+            <a class="btn btn--primary" href="https://vk.me/44lasertag" target="_blank" rel="noopener noreferrer">
+              Записаться
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. КАК ПРОХОДИТ ИГРА
+         ========================================================= -->
+    <section class="section" id="steps">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-label">03 / Как проходит игра</div>
+          <h2 class="section-title">От заявки до <span class="accent">игры</span></h2>
+        </div>
+
+        <div class="steps">
+          <div class="step reveal">
+            <span class="step__num">01</span>
+            <h3 class="step__title">Выберите занятие</h3>
+            <p class="step__text">Посмотрите форматы и выберите подходящий для вашей компании.</p>
+          </div>
+          <div class="step reveal" style="--d:.1s">
+            <span class="step__num">02</span>
+            <h3 class="step__title">Свяжитесь с клубом</h3>
+            <p class="step__text">Позвоните или напишите ВКонтакте.</p>
+          </div>
+          <div class="step reveal" style="--d:.2s">
+            <span class="step__num">03</span>
+            <h3 class="step__title">Уточните детали</h3>
+            <p class="step__text">Сообщите дату, число гостей и что хотите заказать.</p>
+          </div>
+          <div class="step reveal" style="--d:.3s">
+            <span class="step__num">04</span>
+            <h3 class="step__title">Подтвердите бронь</h3>
+            <p class="step__text">Согласуйте время, стоимость и маршрут до клуба.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. ГАЛЕРЕЯ
+         ========================================================= -->
+    <section class="section section--alt" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-label">04 / Галерея</div>
+          <h2 class="section-title">Атмосфера <span class="accent">боя</span></h2>
+        </div>
+
+        <div class="gallery reveal">
+          <figure class="gallery__item">
+            <a href="assets/party-room.jpg"><img src="assets/party-room.jpg" alt="Праздничный стол в комнате отдыха" loading="lazy"></a>
+            <figcaption class="gallery__caption">Праздничный стол в комнате отдыха</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <a href="assets/lounge.jpg"><img src="assets/lounge.jpg" alt="Гости в комнате отдыха" loading="lazy"></a>
+            <figcaption class="gallery__caption">Гости в комнате отдыха</figcaption>
+          </figure>
+        </div>
+        <div class="services__cta reveal">
+          <a class="btn btn--ghost" href="https://vk.ru/albums-90132494" target="_blank" rel="noopener noreferrer">Фотоальбомы клуба</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. ОТЗЫВЫ
+         ========================================================= -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-label">05 / Отзывы</div>
+          <h2 class="section-title">Отзывы <span class="accent">об играх</span></h2>
+        </div>
+
+        <div class="reviews__grid">
+          <article class="review review--cta reveal">
+            <div><h3>Отзывы ВКонтакте</h3><p>Мнения гостей об играх и праздниках.</p></div>
+            <a class="btn" href="https://vk.ru/reviews-90132494" target="_blank" rel="noopener noreferrer">Открыть отзывы</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. КОНТАКТЫ
+         ========================================================= -->
+    <section class="section section--alt" id="contacts">
+      <div class="container contacts__grid">
+        <div class="reveal">
+          <div class="section-head" style="margin-bottom:24px">
+            <div class="section-label">06 / Контакты</div>
+            <h2 class="section-title">Выходи <span class="accent">на связь</span></h2>
+          </div>
+
+          <ul class="contact-list">
+            <li class="contact-item">
+              <div class="contact-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              </div>
+              <div>
+                <div class="contact-item__label">Адрес арены</div>
+                <div class="contact-item__value">Кострома, улица Ткачей, 7, ТЦ «Галерея»</div>
+              </div>
+            </li>
+            <li class="contact-item">
+              <div class="contact-item__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
+              </div>
+              <div>
+                <div class="contact-item__label">Телефон для записи</div>
+                <a class="contact-item__value" href="tel:+79159712121">+7 (915) 971-21-21</a>
+              </div>
+            </li>
+            <li class="contact-item">
+              <div class="contact-item__icon">VK</div>
+              <div>
+                <div class="contact-item__label">Группа ВКонтакте</div>
+                <a class="contact-item__value" href="https://vk.ru/44lasertag" target="_blank" rel="noopener noreferrer">vk.ru/44lasertag</a>
+              </div>
+            </li>
+          </ul>
+
+          <div class="contacts__actions">
+            <a class="btn btn--primary" href="https://yandex.ru/maps/?text=%D0%9A%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BC%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A2%D0%BA%D0%B0%D1%87%D0%B5%D0%B9%2C%207%2C%20%D0%A2%D0%A6%20%C2%AB%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%B5%D1%8F%C2%BB" target="_blank" rel="noopener noreferrer">
+              Построить маршрут
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--outline" href="https://vk.me/44lasertag" target="_blank" rel="noopener noreferrer">Написать ВКонтакте</a>
+            <a class="btn btn--ghost" href="https://vk.ru/44lasertag" target="_blank" rel="noopener noreferrer">Группа ВК</a>
+          </div>
+        </div>
+
+        <!-- Стилизованная "радарная" карта: клик открывает Яндекс.Карты -->
+        <a class="map reveal" style="--d:.15s" href="https://yandex.ru/maps/?text=%D0%9A%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BC%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A2%D0%BA%D0%B0%D1%87%D0%B5%D0%B9%2C%207%2C%20%D0%A2%D0%A6%20%C2%AB%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%B5%D1%8F%C2%BB" target="_blank" rel="noopener noreferrer" aria-label="Открыть адрес арены в Яндекс.Картах">
+          <span class="map__road map__road--1"></span>
+          <span class="map__road map__road--2"></span>
+          <span class="map__road map__road--3"></span>
+          <span class="map__sweep"></span>
+          <span class="map__ring map__ring--1"></span>
+          <span class="map__ring map__ring--2"></span>
+          <span class="map__ring map__ring--3"></span>
+          <span class="map__pin"></span>
+
+          <span class="map__hud"><span>◉ Клуб LEGION</span><span>Кострома</span></span>
+
+          <span class="map__label">
+            <span class="map__address">улица Ткачей, 7, ТЦ «Галерея»<span>Кострома</span></span>
+            <span class="map__open">Открыть в Яндекс.Картах →</span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       9. ФУТЕР
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__big" aria-hidden="true">LEGION</div>
+      <div class="footer__inner">
+        <p class="footer__copy">© <span id="year">2026</span> Клуб LEGION, Кострома</p>
+        <div class="footer__links">
+          <a class="btn btn--ghost btn--sm" href="https://vk.ru/44lasertag" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+          <button class="to-top" type="button" data-to-top aria-label="Наверх">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      /* ---------- 2. Бургер-меню ---------- */
+      const burger = document.getElementById('burger');
+      const nav = document.getElementById('nav');
+
+      function toggleMenu(force) {
+        const open = typeof force === 'boolean' ? force : !nav.classList.contains('is-open');
+        nav.classList.toggle('is-open', open);
+        burger.classList.toggle('is-active', open);
+        burger.setAttribute('aria-expanded', String(open));
+        burger.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
+        document.body.classList.toggle('menu-open', open);
+      }
+
+      burger.addEventListener('click', function () { toggleMenu(); });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () { toggleMenu(false); });
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') toggleMenu(false);
+      });
+      // Закрываем меню, если экран расширили до десктопа
+      const desktopMQ = window.matchMedia('(min-width: 901px)');
+      const onMQ = function (e) { if (e.matches) toggleMenu(false); };
+      if (desktopMQ.addEventListener) desktopMQ.addEventListener('change', onMQ);
+      else if (desktopMQ.addListener) desktopMQ.addListener(onMQ);
+
+      /* ---------- 3. Шапка плотнее при скролле ---------- */
+      const header = document.querySelector('.header');
+      const onScroll = function () { header.classList.toggle('is-scrolled', window.scrollY > 20); };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+
+      /* ---------- 4. Анимация появления блоков ---------- */
+      const revealEls = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const revealObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        revealEls.forEach(function (el) { revealObserver.observe(el); });
+      } else {
+        revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+
+      /* ---------- 5. Подсветка активного пункта меню ---------- */
+      const navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav__link'));
+      const sections = navLinks
+        .map(function (l) { return document.querySelector(l.getAttribute('href')); })
+        .filter(Boolean);
+
+      if ('IntersectionObserver' in window) {
+        const spy = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            navLinks.forEach(function (l) {
+              l.classList.toggle('is-active', l.getAttribute('href') === '#' + entry.target.id);
+            });
+          });
+        }, { rootMargin: '-45% 0px -50% 0px' });
+        sections.forEach(function (s) { spy.observe(s); });
+      }
+
+      /* ---------- 6. Кнопка «Наверх» ---------- */
+      document.querySelectorAll('[data-to-top]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+      });
+
+      /* ---------- 7. Текущий год в копирайте ---------- */
+      document.getElementById('year').textContent = new Date().getFullYear();
+    })();
+  </script>
+</body>
 </html>

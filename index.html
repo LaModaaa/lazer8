@@ -701,9 +701,30 @@
       .footer__inner { flex-direction: column; text-align: center; }
     }
   </style>
-</head>
+<style>
+.club-nav {display:flex;align-items:center;gap:24px;}
+.club-nav a,.club-mobile summary {color:var(--text);font-weight:700;}
+.club-nav a:hover,.club-nav a:focus-visible {color:var(--accent);}
+.club-mobile {display:none;}
+.club-options {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px;}
+.club-options article {padding:20px;border:1px solid #ffffff28;border-radius:8px;}
+.club-options h3 {margin:0 0 8px;}
+.club-photos {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px;}
+.club-photos img {display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px;}
+@media(max-width:720px) {
+  .club-desktop {display:none;}
+  .club-mobile {display:block;margin-left:auto;}
+  .club-mobile summary {cursor:pointer;padding:9px 10px;}
+  .club-mobile .club-nav {position:absolute;inset:100% 0 auto;align-items:stretch;flex-direction:column;gap:0;background:#111510;border-bottom:1px solid #ffffff30;}
+  .club-mobile .club-nav a {padding:12px 20px;}
+  .header .header__inner {gap:6px;}
+  .header .logo {font-size:clamp(12px,4vw,16px);}
+  .header .btn {padding-inline:10px;font-size:12px;}
+  .club-options,.club-photos {grid-template-columns:1fr;}
+}
+</style></head>
 <body id="top">
-<header class="header"><div class="container header__inner"><a class="logo" href="#top">LEGION</a><a class="btn btn--primary btn--sm" href="https://vk.me/44lasertag">Записаться</a></div></header>
+<header class="header"><div class="container header__inner"><a class="logo" href="#top">LEGION</a><nav class="club-nav club-desktop" aria-label="Главное меню"><a href="#about">Форматы игр</a><a href="#gallery">Фото</a><a href="#contacts">Контакты</a></nav><details class="club-mobile"><summary>Меню</summary><nav class="club-nav" aria-label="Главное меню"><a href="#about">Форматы игр</a><a href="#gallery">Фото</a><a href="#contacts">Контакты</a></nav></details><a class="btn btn--primary btn--sm" href="https://vk.me/44lasertag">Записаться</a></div></header>
 <main>
 <section class="hero"><div class="container">
 <div class="hero__content">
@@ -714,9 +735,20 @@
 </div>
 <div class="hero__stats"><div class="stat"><div class="stat__value">09:00–00:00</div><div class="stat__label">Ежедневно</div></div><div class="stat"><div class="stat__value">До 21:00</div><div class="stat__label">Бронирование</div></div></div>
 </div></section>
-<section class="section section--alt" id="about"><div class="container"><h2 class="section-title">Игры <span class="accent">и праздники</span></h2><p class="section-text">На арене можно сыграть с друзьями, отметить детский день рождения или провести корпоратив. В комнату отдыха можно принести угощения. Узнайте стоимость и свободное время у клуба.</p><div class="contacts__actions"><a class="btn btn--ghost" href="https://vk.me/44lasertag">Уточнить стоимость</a></div></div></section>
-<section class="section" id="contacts"><div class="container"><h2 class="section-title">Адрес <span class="accent">и запись</span></h2><p class="section-text">Кострома, улица Ткачей, 7, ТЦ «Галерея»</p><div class="contacts__actions"><a class="btn btn--primary" href="tel:+79159712121">+7 (915) 971-21-21</a><a class="btn btn--ghost" href="https://yandex.ru/maps/?text=%D0%9A%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BC%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A2%D0%BA%D0%B0%D1%87%D0%B5%D0%B9%2C%207%2C%20%D0%A2%D0%A6%20%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%B5%D1%8F">Открыть на карте</a></div></div></section>
+<section class="section section--alt" id="about"><div class="container"><h2 class="section-title">Игры <span class="accent">и праздники</span></h2><p class="section-text">На арене можно сыграть с друзьями, отметить детский день рождения или провести корпоратив. В комнату отдыха можно принести угощения. Узнайте стоимость и свободное время у клуба.</p><div class="club-options"><article><h3>Космический лазертаг</h3><p>Командная игра на арене клуба.</p></article><article><h3>День рождения</h3><p>Игра и чаепитие в комнате отдыха. Угощения можно принести с собой.</p></article><article><h3>Корпоратив</h3><p>Игра для взрослых. Формат и время можно согласовать с клубом.</p></article></div><div class="contacts__actions"><a class="btn btn--ghost" href="https://vk.me/44lasertag">Уточнить стоимость</a></div></div></section>
+<section class="section" id="gallery"><div class="container"><h2 class="section-title">Фото <span class="accent">клуба</span></h2><div class="club-photos"><a href="assets/party-room.jpg"><img src="assets/party-room.jpg" alt="Праздничный стол в комнате отдыха LEGION" loading="lazy"></a><a href="assets/lounge.jpg"><img src="assets/lounge.jpg" alt="Гости в комнате отдыха LEGION" loading="lazy"></a></div></div></section><section class="section" id="contacts"><div class="container"><h2 class="section-title">Адрес <span class="accent">и запись</span></h2><p class="section-text">Кострома, улица Ткачей, 7, ТЦ «Галерея»</p><div class="contacts__actions"><a class="btn btn--primary" href="tel:+79159712121">+7 (915) 971-21-21</a><a class="btn btn--ghost" href="https://yandex.ru/maps/?text=%D0%9A%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%BC%D0%B0%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A2%D0%BA%D0%B0%D1%87%D0%B5%D0%B9%2C%207%2C%20%D0%A2%D0%A6%20%D0%93%D0%B0%D0%BB%D0%B5%D1%80%D0%B5%D1%8F">Открыть на карте</a></div></div></section>
 </main>
 <footer class="footer"><div class="container"><div class="footer__inner"><p class="footer__copy">Лазертаг-клуб LEGION, Кострома</p><a class="btn btn--ghost btn--sm" href="https://vk.ru/44lasertag">Группа ВКонтакте</a></div></div></footer>
-</body>
+<script>
+const menu = document.querySelector('.club-mobile');
+menu.addEventListener('click', (event) => {
+  if (event.target.closest('a')) menu.open = false;
+});
+menu.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && menu.open) {
+    menu.open = false;
+    menu.querySelector('summary').focus();
+  }
+});
+</script></body>
 </html>
